@@ -11,8 +11,8 @@ const NAV_HTML = `
         <ul class="dropdown">
             <li><a href="{root}/works/work1.html">1：美美</a></li>
             <li><a href="{root}/works/work2.html">2：随机井字棋</a></li>
-            <li><a href="{root}/works/work3.html">3：我也不知道是啥</a></li>
-            <li><a href="{root}/works/work4.html">4：我也不知道是啥</a></li>
+            <li><a href="{root}/works/work3.html">3：二重奏·福音战争之记忆</a></li>
+            <li><a href="{root}/works/work4.html">4：血海深仇</a></li>
             <li><a href="{root}/works/work5.html">5：杀死一个炼金术师</a></li>
         </ul>
     </li>
