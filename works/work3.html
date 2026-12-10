@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>二重奏·福音战争之记忆</title>
     <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/game-player.css">
     <link rel="stylesheet" href="../assets/css/backgrounds.css">
+    <link rel="stylesheet" href="../assets/css/screenshot-gallery.css">
     <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/screenshot-gallery.js" defer></script>
 </head>
 
 <body class="tiled-background tiled-background--fire">
@@ -33,24 +34,14 @@
             <li>需要与敌方玩家互相隐瞒和欺诈；</li>
             <li>拥有“特殊牌”这一机制。</li>
 
-        <h3>试玩游戏</h3>
-        <section class="game-player" aria-label="作品3试玩">
-            <button class="game-player__play" type="button">Play</button>
+        <h3>游戏截图</h3>
+        <section class="screenshot-gallery" aria-label="二重奏·福音战争之记忆游戏截图"
+            data-title="二重奏·福音战争之记忆"
+            data-images="../assets/img/screenshots/3-1.jpg|../assets/img/screenshots/3-2.jpg|../assets/img/screenshots/3-3.jpg">
+            <button class="screenshot-gallery__control screenshot-gallery__control--next" type="button" aria-label="下一张截图">←</button>
+            <img class="screenshot-gallery__image" src="../assets/img/screenshots/3-1.jpg" alt="二重奏·福音战争之记忆游戏截图 1/3">
+            <button class="screenshot-gallery__control screenshot-gallery__control--previous" type="button" aria-label="上一张截图">→</button>
         </section>
-        <script>
-            const gamePlayer = document.querySelector('.game-player');
-            const playButton = gamePlayer.querySelector('.game-player__play');
-
-            playButton.addEventListener('click', () => {
-                const gameFrame = document.createElement('iframe');
-                gameFrame.className = 'game-player__frame';
-                gameFrame.src = '../games/work3/duet.html';
-                gameFrame.title = '二重奏·福音战争之记忆';
-                gameFrame.allow = 'autoplay; fullscreen; gamepad';
-
-                gamePlayer.replaceChildren(gameFrame);
-            }, { once: true });
-        </script>
 
         <h3>游戏规则</h3>
         两名玩家被随机分配到红方或黑方。红方使用红桃牌和方块牌，黑方使用梅花牌和黑桃牌。

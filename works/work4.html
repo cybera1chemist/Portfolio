@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>血海深仇</title>
     <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/game-player.css">
     <link rel="stylesheet" href="../assets/css/backgrounds.css">
+    <link rel="stylesheet" href="../assets/css/screenshot-gallery.css">
     <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/screenshot-gallery.js" defer></script>
 </head>
 
 <body class="tiled-background tiled-background--water"></body>
@@ -26,24 +27,14 @@
         <p>为了让玩家体验到合作，我设计了每回合每名玩家只能使用一次技能这一机制。这样的话，死掉的玩家越多，团队整体的前进就越困难。</p>
         <p>为了让玩家体验到竞争，我设计的胜利条件让玩家之间必须争夺资源，还让玩家中出现一个内鬼。</p>        
 
-        <h3>试玩游戏</h3>
-        <section class="game-player" aria-label="作品4试玩">
-            <button class="game-player__play" type="button">Play</button>
+        <h3>游戏截图</h3>
+        <section class="screenshot-gallery" aria-label="血海深仇游戏截图"
+            data-title="血海深仇"
+            data-images="../assets/img/screenshots/4-1.jpg|../assets/img/screenshots/4-2.jpg|../assets/img/screenshots/4-3.jpg|../assets/img/screenshots/4-4.jpg">
+            <button class="screenshot-gallery__control screenshot-gallery__control--next" type="button" aria-label="下一张截图">←</button>
+            <img class="screenshot-gallery__image" src="../assets/img/screenshots/4-1.jpg" alt="血海深仇游戏截图 1/4">
+            <button class="screenshot-gallery__control screenshot-gallery__control--previous" type="button" aria-label="上一张截图">→</button>
         </section>
-        <script>
-            const gamePlayer = document.querySelector('.game-player');
-            const playButton = gamePlayer.querySelector('.game-player__play');
-
-            playButton.addEventListener('click', () => {
-                const gameFrame = document.createElement('iframe');
-                gameFrame.className = 'game-player__frame';
-                gameFrame.src = '../games/work4/血海深仇.html';
-                gameFrame.title = '血海深仇';
-                gameFrame.allow = 'autoplay; fullscreen; gamepad';
-
-                gamePlayer.replaceChildren(gameFrame);
-            }, { once: true });
-        </script>
 
         <h3>游戏规则</h3>
         <h4>背景故事</h4>

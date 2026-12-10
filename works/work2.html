@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>随机井字棋</title>
     <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/game-player.css">
     <link rel="stylesheet" href="../assets/css/backgrounds.css">
+    <link rel="stylesheet" href="../assets/css/screenshot-gallery.css">
     <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/screenshot-gallery.js" defer></script>
 </head>
 
 <body class="tiled-background tiled-background--dirt">
@@ -26,24 +27,14 @@
         <li>假设玩家掷出的点数是 i ，且第 i 行和第 i 列的每个位置都已经有棋子了，则该玩家可以免费重新掷一次骰子。</li>
         <li>胜利条件：玩家的棋子在棋盘上 4 个连成一条直线（横、竖、对角线均可）。若棋盘下满时，无人达成4连，则自动平局。</li>
 
-        <h3>试玩游戏</h3>
-        <section class="game-player" aria-label="随机井字棋试玩">
-            <button class="game-player__play" type="button">Play</button>
+        <h3>游戏截图</h3>
+        <section class="screenshot-gallery" aria-label="随机井字棋游戏截图"
+            data-title="随机井字棋"
+            data-images="../assets/img/screenshots/2-1.jpg|../assets/img/screenshots/2-2.jpg">
+            <button class="screenshot-gallery__control screenshot-gallery__control--next" type="button" aria-label="下一张截图">←</button>
+            <img class="screenshot-gallery__image" src="../assets/img/screenshots/2-1.jpg" alt="随机井字棋游戏截图 1/2">
+            <button class="screenshot-gallery__control screenshot-gallery__control--previous" type="button" aria-label="上一张截图">→</button>
         </section>
-        <script>
-            const gamePlayer = document.querySelector('.game-player');
-            const playButton = gamePlayer.querySelector('.game-player__play');
-
-            playButton.addEventListener('click', () => {
-                const gameFrame = document.createElement('iframe');
-                gameFrame.className = 'game-player__frame';
-                gameFrame.src = '../games/work2/ticktacktoe.html';
-                gameFrame.title = '随机井字棋';
-                gameFrame.allow = 'autoplay; fullscreen; gamepad';
-
-                gamePlayer.replaceChildren(gameFrame);
-            }, { once: true });
-        </script>
 
         <h3>设计思路</h3>
         <h4>随机性的加入</h4>
